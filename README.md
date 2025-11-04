@@ -9,6 +9,8 @@ In manual mode,
     Row Interchange: use ```rA<>rB``` to swap row #A and row #B (r1<>r2 (no spaces))
     Row Scaling:     use ```rA *= c to``` multiply every entry in the #A row by c (r1 *= 3/2)
     Row Replacement: use ```rA += cRB``` to add c times of row #B to row #A (r1 += -3/2r2)
+    Auto Operation:  use ```auto``` to complete all of the steps automatically to reach Echelon and reduced Echelon fornm
+                     use ```exit``` to quit
 
 inspired by hamidb80
 https://github.com/hamidb80/elementary-row-operations/
